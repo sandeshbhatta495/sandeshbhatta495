@@ -49,9 +49,13 @@ A team engineering project developing a GPS-based livestock monitoring system us
 **System components:**
 - GPS-based livestock location tracking.
 - LoRa communication between collars and base station.
+- Collar Devices ( for Animals)
+- Base-station  
 - ESP8266-based local base station.
 - Offline Flutter application with map visualization.
 - Local geofence monitoring and boundary alerts.
+- Multi-hoping Algorithm for keep connection for long distance between colars and Basesation
+- Deep Sleep Algorithm for power optimization 
 
 **Technology:**
 
