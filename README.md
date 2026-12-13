@@ -69,7 +69,7 @@ My personal site with projects, certificates and contact form. [Live site](https
 | 💻 Programming | Python, C, C++, HTML, CSS, JavaScript (basic) |
 | 📊 Data and ML | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow (basic) |
 | ⚙️ Automation | Selenium, BeautifulSoup, n8n |
-| 🔌 Hardware | Arduino, ESP32, ESP8266, Raspberry Pi (basic), circuit design |
+| 🔌 Hardware | Arduino, ESP32, ESP8266, Raspberry Pi 4, circuit design |
 | 🗄️ Data and tools | SQLite, Git, GitHub, Jupyter, Colab |
 | 🎨 Design | Fusion 360, Figma, Photoshop, Canva |
 
