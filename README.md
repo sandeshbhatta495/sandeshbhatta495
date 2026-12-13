@@ -1,113 +1,173 @@
-# Hi, I’m Sandesh Bhatta 👋
+# Hi, I'm Sandesh Bhatta 👋
 
-**Electronics, Communication and Information Engineering (BEI) student, Tribhuvan University, Nepal 🇳🇵**
+### BEI Engineering Student | AI/ML | Embedded Systems | IoT
 
-`Python` · `Machine Learning` · `Automation` · `IoT`
+Electronics, Communication and Information Engineering student at Tribhuvan University, Nepal 🇳🇵.
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-visit-0A66C2)](https://www.sandeshbhatta495.com.np)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-connect-0A66C2)](https://www.linkedin.com/in/sandesh-bhatta)
-[![Email](https://img.shields.io/badge/📧_Email-write-D14836)](mailto:bhattasandesh148@gmail.com)
-[![Idea](https://img.shields.io/badge/💡_Send_an_idea-open_issue-2EA44F)](https://github.com/sandeshbhatta495/sandeshbhatta495/issues/new)
+I enjoy building practical engineering solutions by combining **Artificial Intelligence, Machine Learning, Embedded Systems, and Electronics**.
 
----
+My interests include intelligent systems, wireless sensor networks, edge computing, automation, and hardware-software integration.
 
-## 🚀 Featured Projects
-
-### 📄 Sarkari-Sarathi · 
-Offline, multilingual assistant that helps create Nepali government documents.
-- 🎙️ Nepali speech input
-- ✍️ Handwriting recognition
-- 🖨️ A4 PDF output with Bikram Sambat dates
-
-`Python` `ASR` `CNN` `WeasyPrint`
-
-### 🐄 LoRa Livestock Tracker · `team project, software lead , Embedded Engineering `
-GPS geofencing to monitor livestock in Himalayan pastures.
-- 📍 Geofence check on the collar
-- 🗺️ Offline maps
-- 🔔 Boundary alerts in a Flutter app
-
-`Flutter` `ESP32` `ESP8266` `LoRa` `SQLite`
-
-```mermaid
-flowchart LR
-    A[🐄 GPS collar] -- LoRa --> B[📡 Base station] -- WebSocket --> C[📱 Flutter app]
-```
-
-### 🌐 [Portfolio Website](https://github.com/sandeshbhatta495/Portfolio)
-My personal site with projects, certificates and contact form. [Live site](https://www.sandeshbhatta495.com.np)
-
-`Flask` `HTML` `CSS` `JavaScript`
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://www.sandeshbhatta495.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sandesh-bhatta)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bhattasandesh148@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/sandeshbhatta495)
 
 ---
 
-## 🧪 More Projects
+## 🚀 Featured Engineering Projects
 
-| Project | What it does | Tech |
+Projects where I explore the intersection of software, electronics, communication, and intelligent systems.
+
+### 1. 🧠 Sarkari-Sarathi
+**Offline AI-Powered Digital Scribe for Local Government in Nepal**
+
+An ongoing project focused on making government application preparation easier for citizens through an offline-capable digital assistant.
+
+**Key objectives:**
+- Generate structured Nepali government applications.
+- Produce print-ready A4 PDF documents.
+- Support Bikram Sambat date conversion.
+- Explore Nepali speech recognition and handwriting recognition.
+- Design for low-resource and offline environments.
+
+**Technology:**
+
+`Python` `Machine Learning` `ASR` `OCR` `PDF Generation` `NLP`
+
+**Focus:** Applied AI/ML · Document Intelligence · Offline Computing
+
+---
+
+### 2. 🐄 LoRa-Integrated GPS Geo-Fencing System
+**Smart Livestock Monitoring in Himalayan Pastures**
+
+A team engineering project developing a GPS-based livestock monitoring system using LoRa communication without GSM or cloud dependency.
+
+**My contribution:** Software Lead and Embedded Systems Engineering.
+
+**System components:**
+- GPS-based livestock location tracking.
+- LoRa communication between collars and base station.
+- ESP8266-based local base station.
+- Offline Flutter application with map visualization.
+- Local geofence monitoring and boundary alerts.
+
+**Technology:**
+
+`Arduino` `C++` `ESP8266` `GPS` `LoRa SX1278` `Flutter` `SQLite` `WebSocket`
+
+**Focus:** Embedded Systems · Wireless Communication · IoT
+
+---
+
+### 3. ⚙️ Embedded Systems & Electronics Prototyping
+
+I also explore practical hardware development, microcontroller programming, and hardware-software integration.
+
+Areas of exploration:
+- ESP32-based Wi-Fi-controlled robotic vehicle.
+- Motor control and embedded programming.
+- Sensor interfacing and data acquisition.
+- Wireless communication and electronics prototyping.
+- Power management and hardware integration.
+
+**Technology:**
+
+`ESP32` `Arduino` `C/C++` `L298N` `Sensors` `Electronics`
+
+---
+
+## 🔬 AI/ML & Software Projects
+
+| Project | Description | Technology |
 |---|---|---|
-| 🎬 Movie Recommender | Suggests similar movies | Python, TMDB 5000 |
-| 🌱 Smart Agriculture | Controls irrigation using soil and weather data | Arduino, C++, sensors |
-| 📊 Diwali Sales Analysis | Finds customer and regional sales trends | Pandas, Seaborn |
-| 🎓 Result Management | Manages student records and reports | Tkinter, SQLite |
-| 🤖 AI Agent | Handles reminders, alerts and tasks | n8n |
-| ✈️ Telegram Agent | Voice commands for news and email | n8n |
-| 💬 WhatsApp Automation | Sends messages through the browser | Python |
-| 🌦️ Weather App | Shows live weather | JavaScript, OpenWeather API |
-| 🗨️ Chatbot | Basic NLP practice chatbot | TensorFlow |
-| 📦 Inventory System | Tracks stock and makes reports | Python, Pandas |
-| 🏦 Banking System | Accounts and transactions in the terminal | Python |
-| 📱 Mobile Stand | 3D designed and printed | Fusion 360 |
+| 🎬 Movie Recommender | Content-based movie recommendation | Python, Scikit-learn |
+| 🗨️ NLP Chatbot | Basic conversational AI experimentation | Python, TensorFlow |
+| 📊 Diwali Sales Analysis | Exploratory data analysis and visualization | Pandas, Seaborn |
+| 🌱 Smart Agriculture | Sensor-based irrigation automation | Arduino, C++, Sensors |
+| 🤖 AI Agent | Workflow automation and task management | n8n |
+| ✈️ Telegram Agent | Voice-assisted automation workflows | n8n |
+| 📦 Inventory System | Inventory management and reporting | Python, SQLite |
+| 🎓 Result Management | Student records and result processing | Python, Tkinter, SQLite |
 
-👉 [See all repositories](https://github.com/sandeshbhatta495?tab=repositories)
+🌐 **[Explore all my repositories →](https://github.com/sandeshbhatta495?tab=repositories)**
 
 ---
 
-## 🧰 Skills
+## 🧰 Technical Skills
 
-| Area | Tools |
-|---|---|
-| 💻 Programming | Python, C, C++, HTML, CSS, JavaScript (basic) |
-| 📊 Data and ML | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow (basic) |
-| ⚙️ Automation | Selenium, BeautifulSoup, n8n |
-| 🔌 Hardware | Arduino, ESP32, ESP8266, Raspberry Pi 4, circuit design |
-| 🗄️ Data and tools | SQLite, Git, GitHub, Jupyter, Colab |
-| 🎨 Design | Fusion 360, Figma, Photoshop, Canva |
+### AI & Machine Learning
+`Python` `NumPy` `Pandas` `Matplotlib` `Seaborn` `Scikit-learn` `TensorFlow (Basic)`
+
+### Embedded Systems & Electronics
+`C` `C++` `Arduino` `ESP32` `ESP8266` `Sensors` `Microcontrollers` `Circuit Prototyping`
+
+### Communication & IoT
+`LoRa` `GPS` `UART` `I2C` `SPI` `Wireless Sensor Networks` `WebSocket`
+
+### Software & Development
+`Flask` `HTML` `CSS` `JavaScript (Basic)` `SQLite` `Git` `GitHub`
+
+### Tools & Design
+`Jupyter Notebook` `Google Colab` `Linux` `Fusion 360` `Figma`
 
 ---
 
-## 🎓 Certifications
+## 🎓 Certifications & Learning
 
 <details>
-<summary>Click to view</summary>
+<summary><strong>AI, Machine Learning & Data Science</strong></summary>
 
-- Supervised Machine Learning: Regression (DeepLearning.AI and Stanford)
-- Advanced Learning Algorithms (DeepLearning.AI and Stanford)
-- AI for Everyone (DeepLearning.AI)
-- ChatGPT Prompt Engineering for Developers (DeepLearning.AI)
-- AI for Beginners (HP LIFE)
-- What Is Generative AI? (LinkedIn Learning)
-- Python with Data Science (Tech Axis)
-- UI/UX Design with Figma (RIU)
-- Git and GitHub Workshop (ARC)
-- 3D Design and Printing (HP LIFE / RIU)
-- Cyber Security Awareness (HP LIFE)
-- Effective Presentations (HP LIFE)
-- HP LIFE Ambassador (2025)
+- Supervised Machine Learning: Regression – DeepLearning.AI & Stanford
+- Advanced Learning Algorithms – DeepLearning.AI & Stanford
+- AI for Everyone – DeepLearning.AI
+- ChatGPT Prompt Engineering for Developers – DeepLearning.AI
+- AI for Beginners – HP LIFE
+- What Is Generative AI? – LinkedIn Learning
+- Python with Data Science – Tech Axis
+
+</details>
+
+<details>
+<summary><strong>Engineering, Design & Professional Development</strong></summary>
+
+- 3D Design and Printing – HP LIFE / RIU
+- UI/UX Design with Figma – RIU
+- Git and GitHub Workshop – ARC
+- Cyber Security Awareness – HP LIFE
+- Effective Presentations – HP LIFE
+- HP LIFE Ambassador – 2025
 
 </details>
 
 ---
 
-## 🌱 Now Learning
-ML model improvement · Python automation · IoT APIs · Wireless sensor networks
+## 🌱 Currently Exploring
 
-## 🛠️ Have a problem that needs an engineer?
+- **AI/ML:** Model development, evaluation, and practical ML applications.
+- **Embedded AI:** Bringing intelligent processing closer to hardware.
+- **Embedded Systems:** ESP32, microcontrollers, sensors, and firmware.
+- **Wireless Communication:** LoRa and wireless sensor networks.
+- **Electronics:** Circuit design, prototyping, and PCB fundamentals.
+- **Linux:** Development environments and lightweight computing.
 
-I’m open to work on Python, ML, automation, IoT and open-source projects.
+---
 
-Tell me:
-1. ❓ What is the problem?
-2. 👥 Who has it?
-3. ⚙️ What did you try?
+## 🤝 Let's Build Something Useful
 
-👉 [**Open an issue**](https://github.com/sandeshbhatta495/sandeshbhatta495/issues/new) or [email me](mailto:bhattasandesh148@gmail.com)
+I'm interested in collaborating on projects involving:
+
+- Artificial Intelligence and Machine Learning.
+- Embedded Systems and Electronics.
+- IoT and Wireless Communication.
+- Open-source engineering projects.
+- Practical technology solutions for local communities.
+
+Have an interesting engineering problem or project idea?
+
+**[Open an issue](https://github.com/sandeshbhatta495/sandeshbhatta495/issues/new)** or [contact me via email](mailto:bhattasandesh148@gmail.com).
+
+---
+
+*Learning, experimenting, and building — one project at a time.* 🚀
